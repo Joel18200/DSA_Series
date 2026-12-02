@@ -1,4 +1,6 @@
 class Solution:
-    def rotate(self, nums: List[int], k: int) -> None:
+    def rotate(self, nums: list[int], k: int) -> None:
         k=k%len(nums)
         nums[:]=nums[-k:]+nums[:-k]
+        return nums
+        
