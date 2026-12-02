@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Joel18200/DSA_Series/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/Joel18200/DSA_Series/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Joel18200/DSA_Series/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Joel18200/DSA_Series/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Joel18200/DSA_Series/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/Joel18200/DSA_Series/tree/master/0454-4sum-ii) |
 | [0567-permutation-in-string](https://github.com/Joel18200/DSA_Series/tree/master/0567-permutation-in-string) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/Joel18200/DSA_Series/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/Joel18200/DSA_Series/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/Joel18200/DSA_Series/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/Joel18200/DSA_Series/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Joel18200/DSA_Series/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/Joel18200/DSA_Series/tree/master/0334-increasing-triplet-subsequence) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Joel18200/DSA_Series/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Joel18200/DSA_Series/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Joel18200/DSA_Series/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Joel18200/DSA_Series/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/Joel18200/DSA_Series/tree/master/0268-missing-number) |
 | [0875-koko-eating-bananas](https://github.com/Joel18200/DSA_Series/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
 |  |
@@ -218,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Joel18200/DSA_Series/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Joel18200/DSA_Series/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Joel18200/DSA_Series/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Joel18200/DSA_Series/tree/master/0268-missing-number) |
 | [0486-predict-the-winner](https://github.com/Joel18200/DSA_Series/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Joel18200/DSA_Series/tree/master/0628-maximum-product-of-three-numbers) |
 | [0877-stone-game](https://github.com/Joel18200/DSA_Series/tree/master/0877-stone-game) |
@@ -266,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Joel18200/DSA_Series/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Joel18200/DSA_Series/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/Joel18200/DSA_Series/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Joel18200/DSA_Series/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Joel18200/DSA_Series/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Joel18200/DSA_Series/tree/master/0645-set-mismatch) |
 | [0853-car-fleet](https://github.com/Joel18200/DSA_Series/tree/master/0853-car-fleet) |
@@ -431,6 +436,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Joel18200/DSA_Series/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/Joel18200/DSA_Series/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Joel18200/DSA_Series/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/Joel18200/DSA_Series/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/Joel18200/DSA_Series/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/Joel18200/DSA_Series/tree/master/0645-set-mismatch) |
 | [1386-cinema-seat-allocation](https://github.com/Joel18200/DSA_Series/tree/master/1386-cinema-seat-allocation) |
