@@ -1,3 +1,15 @@
+# Data Structures & Algorithms Practice
+
+A topic-indexed collection of coding interview exercises and solutions.
+
+## How to use this repository
+
+- Browse the topic sections below to choose a problem.
+- Open a problem directory to inspect its submitted solution and available details.
+- Try solving the problem independently before comparing approaches and complexity.
+
+The generated topic index below is maintained by LeetHub; keep the generated markers intact when updating the README.
+
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 <!---LeetCode Topics Start-->
 # LeetCode Topics
